@@ -3,161 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin J Nally | PHOTOGRAPHY</title>
-    <link rel="icon" type="image/png" href="images/favicon.png"> 
+    <title>Kevin J Nally | Photography</title>
+    <meta name="description" content="Contact sheets organized across trips, mountaineering, street, and architecture — plus camera setup specs.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kevin J Nally</h1>
-        <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="structures.html">STRUCTURES</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="updates.html">UPDATES</a>
-            <a href="KevinJNallyResume.pdf" target="_blank">RESUME</a>
-            <a href="contact.html">CONNECT</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link">Structures</a>
+                <a href="photography.html" class="nav-link" aria-current="page">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html">Structures</a>
+            <a href="photography.html" aria-current="page">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html">Connect</a>
         </nav>
     </header>
 
-    <main class="container">
-        <section class="photography">
-            <h2>PHOTOGRAPHY</h2>
-        </section>
-            
-            <div class="filter-nav">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="nature">Nature</button>
-                <button class="filter-btn" data-filter="architecture">Architecture</button>
-                <button class="filter-btn" data-filter="portraits">Portraits</button>
-                <button class="filter-btn" data-filter="street">Street</button>
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Photography</span></p>
+                <h1 class="page-title">Photography</h1>
+                <p class="page-lead">
+                    Archive organized into dedicated contact-sheet pages by theme and trip. Click any category to open its full sheet, inspect frames in the viewer, or filter by camera body.
+                </p>
             </div>
+        </section>
 
-            <div class="masonry-grid" id="photo-gallery">
-                
-                <div class="photo-item" data-category="nature">
-                    <img src="images/olympicforest.jpg" alt="Olympic National Park">
-                    <div class="caption-overlay">PNW Forest, Fujifilm X-T30</div>
+        <section class="section">
+            <div class="container">
+                <div class="photo-cat-grid">
+                    <a href="photo-trips.html" class="photo-cat-card">
+                        <div class="photo-cat-cover">
+                            <img src="images/aksuu.jpg" alt="Ak Suu Traverse mountains in Kyrgyzstan">
+                        </div>
+                        <div class="photo-cat-head">
+                            <h2 class="photo-cat-title">Trips</h2>
+                            <span class="photo-cat-count" data-category-count="trips">00 frames</span>
+                        </div>
+                        <p class="photo-cat-desc">Grouped travel contact sheets covering the Ak Suu Traverse, Japan, Italy, Paris, and New England.</p>
+                    </a>
+
+                    <a href="photo-mountaineering.html" class="photo-cat-card">
+                        <div class="photo-cat-cover">
+                            <img src="images/santisunrise.jpg" alt="Sunrise ascent on Mount Whitney">
+                        </div>
+                        <div class="photo-cat-head">
+                            <h2 class="photo-cat-title">Mountaineering</h2>
+                            <span class="photo-cat-count" data-category-count="mountaineering">00 frames</span>
+                        </div>
+                        <p class="photo-cat-desc">Alpine routes, backcountry camps, desert sandstone, and Pacific shorelines.</p>
+                    </a>
+
+                    <a href="photo-street.html" class="photo-cat-card">
+                        <div class="photo-cat-cover">
+                            <img src="images/kyotoumbrella.jpg" alt="Kyoto bridge in rain on 35mm film">
+                        </div>
+                        <div class="photo-cat-head">
+                            <h2 class="photo-cat-title">Street</h2>
+                            <span class="photo-cat-count" data-category-count="street">00 frames</span>
+                        </div>
+                        <p class="photo-cat-desc">Everyday light, transit, and quiet urban frames across Kyoto, Osaka, Sorrento, Paris, and La Jolla.</p>
+                    </a>
+
+                    <a href="photo-architecture.html" class="photo-cat-card">
+                        <div class="photo-cat-cover">
+                            <img src="images/pantheon.jpg" alt="Interior dome of the Pantheon in Rome">
+                        </div>
+                        <div class="photo-cat-head">
+                            <h2 class="photo-cat-title">Architecture</h2>
+                            <span class="photo-cat-count" data-category-count="architecture">00 frames</span>
+                        </div>
+                        <p class="photo-cat-desc">Classical domes, stairwells, concrete framing, barns, and coastal timber structures.</p>
+                    </a>
                 </div>
+            </div>
+        </section>
 
-                <div class="photo-item" data-category="architecture">
-                    <img src="images/pantheon.jpg" alt="Pantheon">
-                    <div class="caption-overlay">Pantheon, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="street">
-                    <img src="images/sorrentodock.jpg" alt="Sorrento Docks">
-                    <div class="caption-overlay">Sorrento, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="nature">
-                    <img src="images/olympicocean.jpg" alt="Olympic National Park">
-                    <div class="caption-overlay">Pacific, Olympus OM4</div>
-                </div>
-
-                <div class="photo-item" data-category="portraits">
-                    <img src="images/utahportrait.jpg" alt="Sand Dunes Portrait">
-                    <div class="caption-overlay">Dunes, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="street">
-                    <img src="images/japantruck.jpg" alt="Japanese Truck">
-                    <div class="caption-overlay">Mini Truck, Olympus OM4</div>
-                </div>
-
-                <div class="photo-item" data-category="nature">
-                    <img src="images/lighthouse.jpg" alt="Capri Lighthouse">
-                    <div class="caption-overlay">Lighthouse, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="nature">
-                    <img src="images/shenandoah.jpg" alt="Barn">
-                    <div class="caption-overlay">Barn, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="portraits">
-                    <img src="images/santisunrise.jpg" alt="Sunrise on Mt. Whitney">
-                    <div class="caption-overlay">Mountaineer, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="portraits">
-                    <img src="images/capri.jpg" alt="Capri, Italy">
-                    <div class="caption-overlay">Capri, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="nature">
-                    <img src="images/capecodtree.jpg" alt="Autumn Tree">
-                    <div class="caption-overlay">Fall, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="architecture">
-                    <img src="images/italychurch.jpg" alt="Rome Church">
-                    <div class="caption-overlay">Church, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="nature">
-                    <img src="images/pinchotcamp.jpg" alt="Pinchot State Forest Camping">
-                    <div class="caption-overlay">Camp, Fujifilm X-T30</div>
+        <section class="section" id="camera-setup">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Equipment</p>
+                        <h2 class="section-title">Camera Setup</h2>
+                        <p class="section-desc">Current camera bodies used across this archive. Lens and film stock rows are ready to be filled in as the kit expands.</p>
+                    </div>
                 </div>
 
-                <div class="photo-item" data-category="nature">
-                    <img src="images/whitneyrock.jpg" alt="Rome Church">
-                    <div class="caption-overlay">Pink Sunrise, Fujifilm X-T30</div>
+                <div class="data-table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Body</th>
+                                <th>Format</th>
+                                <th>Primary Lens</th>
+                                <th>Film Stock / Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="mono-cell">Fujifilm X-T30</td>
+                                <td class="muted-cell">Digital · APS-C Mirrorless</td>
+                                <td class="muted-cell">—</td>
+                                <td class="muted-cell">Primary digital travel &amp; everyday body</td>
+                            </tr>
+                            <tr>
+                                <td class="mono-cell">Olympus OM-4</td>
+                                <td class="muted-cell">35mm Film · SLR</td>
+                                <td class="muted-cell">—</td>
+                                <td class="muted-cell">Primary analog body</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
-
-                <div class="photo-item" data-category="street">
-                    <img src="images/kyotoumbrella.jpg" alt="Kyoto Street Photography">
-                    <div class="caption-overlay">Kyoto Bridge, Olympus OM4</div>
-                </div>
-
-                <div class="photo-item" data-category="street">
-                    <img src="images/parislamp.jpg" alt="Paris Lamppost">
-                    <div class="caption-overlay">Lookout, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="street">
-                    <img src="images/japantaxi.jpg" alt="Kyoto Taxi">
-                    <div class="caption-overlay">Taxi, Fujifilm X-T30</div>
-                </div>
-
-                <div class="photo-item" data-category="portrait">
-                    <img src="images/sdpose.jpg" alt="La Jolla Shores">
-                    <div class="caption-overlay">La Jolla, Fujifilm X-T30</div>
-                </div>
-                
-                </div>
+            </div>
         </section>
     </main>
 
-    <script>
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const photoItems = document.querySelectorAll('.photo-item');
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Remove the solid black 'active' class from all buttons
-                filterBtns.forEach(b => b.classList.remove('active'));
-                // Add the solid black 'active' class to the clicked button
-                btn.classList.add('active');
-
-                const filterValue = btn.getAttribute('data-filter');
-
-                // Loop through all photos to hide or show them
-                photoItems.forEach(item => {
-                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
-                        item.style.display = 'block'; // Show photo
-                    } else {
-                        item.style.display = 'none';  // Hide photo
-                    }
-                });
-            });
-        });
-    </script>
-
-    <footer>
-        <p>Contact me: kevinnally01@gmail.com</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="structures.html">Structures</a>
+                <a href="photography.html">Photography</a>
+                <a href="races.html">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+                <a href="contact.html">Connect</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/photos.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>

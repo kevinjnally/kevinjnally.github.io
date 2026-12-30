@@ -3,45 +3,200 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin J Nally | ABOUT</title>
-    <link rel="icon" type="image/png" href="images/favicon.png"> <link rel="stylesheet" href="style.css">
+    <title>Kevin J Nally</title>
+    <meta name="description" content="Structural engineer at Mulhern &amp; Kulp, graduate student at Villanova University, photographer on digital and 35mm film, and endurance athlete.">
+    <meta property="og:title" content="Kevin J Nally">
+    <meta property="og:description" content="Structural engineering, photography contact sheets, and verified endurance marks.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kevin J Nally</h1>
-        <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="structures.html">STRUCTURES</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="updates.html">UPDATES</a>
-            <a href="KevinJNallyResume.pdf" target="_blank">RESUME</a>
-            <a href="contact.html">CONNECT</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-current="page">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link">Structures</a>
+                <a href="photography.html" class="nav-link">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html">Structures</a>
+            <a href="photography.html">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html">Connect</a>
         </nav>
     </header>
 
-    <main class="container">
-        
-        <section id="about" class="hero-minimal">
-            <div class="hero-image-wrapper">
-                <img src="images/DSCF1217.jpeg" alt="Kevin J Nally">
-            </div>
-            
-            <div class="hero-text-wrapper">
-                <div class="hero-roles">
-                    <p class="role-line">Engineer at Mulhern & Kulp Structural Engineering</p>
-                    <p class="role-line">Graduate Student at Villanova University</p>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <p class="hero-eyebrow">Philadelphia, PA · Structural Engineering · Photography · Endurance</p>
+                        <h1 class="hero-title">Engineering resilient structures, shooting film, and chasing endurance.</h1>
+                        <p class="hero-lead">
+                            Structural engineer at Mulhern &amp; Kulp and graduate student at Villanova University. Documenting buildings, landscapes, and travel on digital and 35mm film.
+                        </p>
+                        <dl class="hero-facts">
+                            <div>
+                                <dt class="hero-fact-label">Practice</dt>
+                                <dd class="hero-fact-value">Mulhern &amp; Kulp Structural Engineering</dd>
+                            </div>
+                            <div>
+                                <dt class="hero-fact-label">Graduate Study</dt>
+                                <dd class="hero-fact-value">Villanova University · M.S.</dd>
+                            </div>
+                            <div>
+                                <dt class="hero-fact-label">Undergraduate</dt>
+                                <dd class="hero-fact-value">Drexel University · B.S. '26</dd>
+                            </div>
+                            <div>
+                                <dt class="hero-fact-label">Camera Kit</dt>
+                                <dd class="hero-fact-value">Fujifilm X-T30 · Olympus OM-4</dd>
+                            </div>
+                        </dl>
+                        <div class="hero-actions">
+                            <a href="structures.html" class="btn">View Structures</a>
+                            <a href="photography.html" class="btn btn--ghost">Explore Photography</a>
+                        </div>
+                    </div>
+
+                    <figure class="hero-media">
+                        <div class="hero-media-frame">
+                            <img src="images/DSCF1217.jpeg" alt="Portrait of Kevin J Nally">
+                        </div>
+                        <figcaption class="hero-caption">
+                            <span>Kevin J Nally</span>
+                            <span>Philadelphia, PA</span>
+                        </figcaption>
+                    </figure>
                 </div>
-                <p class="hero-passion">Passionate about designing resilient and sustainable structures, photography, and endurance sports.</p>
             </div>
         </section>
 
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Primary Work</p>
+                        <h2 class="section-title">Structures &amp; Photography</h2>
+                    </div>
+                </div>
+
+                <div class="pillar-grid">
+                    <a href="structures.html" class="pillar-card">
+                        <div class="pillar-media">
+                            <img src="images/seniordesignrender.png" alt="Hunting Park Residences mass timber hybrid rendering" loading="lazy">
+                        </div>
+                        <div class="meta-line">
+                            <span>01</span>
+                            <span class="meta-sep">·</span>
+                            <span>Mulhern &amp; Kulp</span>
+                            <span class="meta-sep">·</span>
+                            <span>Villanova M.S.</span>
+                        </div>
+                        <h3 class="pillar-title">Structures</h3>
+                        <p class="pillar-desc">Current structural engineering practice, graduate study focus, and a separate undergraduate archive covering mass timber design and urban material research.</p>
+                        <span class="pillar-footer">Open Structures &rarr;</span>
+                    </a>
+
+                    <a href="photography.html" class="pillar-card">
+                        <div class="pillar-media">
+                            <img src="images/capri.jpg" alt="Capri coastline photographed on Fujifilm X-T30" loading="lazy">
+                        </div>
+                        <div class="meta-line">
+                            <span>02</span>
+                            <span class="meta-sep">·</span>
+                            <span>4 Categories</span>
+                            <span class="meta-sep">·</span>
+                            <span>Contact Sheets</span>
+                        </div>
+                        <h3 class="pillar-title">Photography</h3>
+                        <p class="pillar-desc">Curated contact sheets organized across trips, mountaineering, street, and architecture — plus camera body specs for digital and 35mm film work.</p>
+                        <span class="pillar-footer">Open Photography &rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Contact Sheet Preview</p>
+                        <h2 class="section-title">Selected Frames</h2>
+                    </div>
+                    <a href="photography.html" class="inline-link">All Categories &rarr;</a>
+                </div>
+
+                <div class="sheet-grid sheet-grid--preview" data-photo-preview></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Verified Results</p>
+                        <h2 class="section-title">Race Marks</h2>
+                    </div>
+                    <a href="races.html" class="inline-link">Full Race Sheet &rarr;</a>
+                </div>
+
+                <div class="marks-strip">
+                    <div class="mark-cell">
+                        <span class="mark-label">5K</span>
+                        <span class="mark-value">16:30</span>
+                        <span class="mark-sub">La Jolla · 8th overall</span>
+                    </div>
+                    <div class="mark-cell">
+                        <span class="mark-label">10 Mile</span>
+                        <span class="mark-value">58:20</span>
+                        <span class="mark-sub">Broad Street Run '26</span>
+                    </div>
+                    <div class="mark-cell">
+                        <span class="mark-label">Half Marathon</span>
+                        <span class="mark-value">1:18:20</span>
+                        <span class="mark-sub">Jersey City '26</span>
+                    </div>
+                    <div class="mark-cell">
+                        <span class="mark-label">Ironman 70.3</span>
+                        <span class="mark-value">5:22:15</span>
+                        <span class="mark-sub">Musselman '25</span>
+                    </div>
+                    <div class="mark-cell">
+                        <span class="mark-label">Single-Day Summit</span>
+                        <span class="mark-value">14,505 ft</span>
+                        <span class="mark-sub">Mt. Whitney · 18 hrs</span>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-
-    <footer>
-        <p>Contact me: kevinnally01@gmail.com</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="structures.html">Structures</a>
+                <a href="photography.html">Photography</a>
+                <a href="races.html">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+                <a href="contact.html">Connect</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/photos.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>

@@ -4,93 +4,164 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kevin J Nally | Hunting Park Residences</title>
-    <link rel="icon" type="image/png" href="images/favicon.png"> 
+    <meta name="description" content="Drexel undergraduate senior design project: nine-story hybrid mass timber and concrete affordable housing development in North Philadelphia.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kevin J Nally</h1>
-        <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="structures.html">STRUCTURES</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="updates.html">UPDATES</a>
-            <a href="KevinNallyResume.pdf" target="_blank">RESUME</a>
-            <a href="contact.html">CONNECT</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link" aria-current="page">Structures</a>
+                <a href="photography.html" class="nav-link">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html" aria-current="page">Structures</a>
+            <a href="photography.html">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html">Connect</a>
         </nav>
     </header>
 
-    <div class="project-hero">
-        <img src="images/seniordesignrender.png" alt="Hunting Park Residences Exterior">
-        <div class="project-hero-title">
-            <h2>Hunting Park Residences</h2>
-            <p>LEED Gold Affordable Housing Mixed-Use Development</p>
-        </div>
-    </div>
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span>
+                    <a href="structures.html">Structures</a> <span>/</span>
+                    <a href="academic-archive.html">Undergraduate Archive</a> <span>/</span>
+                    <span>Hunting Park Residences</span>
+                </p>
+                <h1 class="page-title">Hunting Park Residences</h1>
+                <p class="page-lead">
+                    LEED Gold nine-story mixed-use affordable housing concept pairing a cast-in-place concrete podium with a mass timber superstructure. Drexel University undergraduate senior design project.
+                </p>
+            </div>
+        </section>
 
-    <main class="container">
-        <div class="case-study-grid">
-            
-            <aside class="project-meta">
-                <div class="meta-item">
-                    <h4>Location</h4>
-                    <p>North Philadelphia, PA</p>
-                </div>
-                <div class="meta-item">
-                    <h4>Project Type</h4>
-                    <p>Senior Design</p>
-                </div>
-                <div class="meta-item">
-                    <h4>Primary Materials</h4>
-                    <p>Mass Timber (Glulam + CLT) & Cast-in-Place Concrete</p>
-                </div>
-            </aside>
+        <div class="container">
+            <div class="case-hero-media" role="button" tabindex="0" data-lightbox-src="images/seniordesignrender.png" data-lightbox-group="hp" data-lightbox-title="Hunting Park Residences Exterior" data-lightbox-meta="Senior Design Rendering · North Philadelphia, PA">
+                <img src="images/seniordesignrender.png" alt="Hunting Park Residences Exterior Rendering">
+            </div>
 
-            <article class="project-content">
-                <h3>Project Background</h3>
-                <p>The Hunting Park Residences project is a nine-story mixed-use development designed to tackle two critical challenges: environmental sustainability and Philadelphia's ongoing housing shortage. Traditionally, mid-rise buildings rely heavily on steel and concrete, which carry a massive carbon footprint. To change this, our team engineered an eco-friendly "hybrid" structure that pairs a strong concrete base with upper floors made entirely of mass timber.</p>
+            <div class="case-layout">
+                <aside class="eng-sheet" aria-label="Engineering specifications">
+                    <p class="eng-sheet-title">Engineering Sheet · A1</p>
+                    <dl style="margin: 0;">
+                        <div class="eng-row">
+                            <dt>Classification</dt>
+                            <dd>Undergraduate Senior Design (Drexel)</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Location</dt>
+                            <dd>North Philadelphia, PA</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Building Height</dt>
+                            <dd class="mono">9 stories · Mixed-use</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Gravity System</dt>
+                            <dd>Nordic Structures Lam+ Glulam columns &amp; beams · X-Lam CLT floors</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Lateral System</dt>
+                            <dd>CIP concrete shearwalls around 4 stair and elevator cores</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Column Grid Offset</dt>
+                            <dd class="mono">20' × 30' podium / 20' × 20' upper (10' transfer)</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Transfer T-Beam</dt>
+                            <dd class="mono">24" × 48" · 12-#10 bot · 4-#8 top · #4 stirrups @ 3" o.c.</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Recognition</dt>
+                            <dd>Sole CAEE project selected for Drexel COE competition</dd>
+                        </div>
+                    </dl>
+                </aside>
 
-                <p>Beyond its low-carbon design, our motivation is deeply rooted in the local community. By integrating affordable housing units into the development, we are directly responding to the pressing need for accessible, high-quality living spaces in this specific area of Philadelphia.</p>
+                <article class="case-prose">
+                    <h2>Project Background</h2>
+                    <p>The Hunting Park Residences project is a nine-story mixed-use development designed to address two challenges: embodied carbon in mid-rise construction and Philadelphia's affordable housing shortage. Rather than framing the entire structure in steel or concrete, our interdisciplinary team engineered a hybrid system pairing a concrete podium with mass timber upper floors.</p>
+                    <p>By integrating affordable housing units into the development, the design responds directly to the need for accessible, durable living spaces in North Philadelphia while targeting LEED Gold performance.</p>
 
-                <div class="project-content-image">
-                    <img src="images/seniordesignstructure.png" alt="Isometric Structural View">
-                    <p class="caption">Figure 1: Isometric view of the building's structural system.</p>
-                </div>
-                
-                <h3>Structural System Optimization</h3>
-                <p>The Hunting Park Residences project challenged our interdisciplinary senior design team to engineer a resilient, nine-story mixed-use building prioritizing low-embodied carbon materials. The final structural strategy required balancing the unique demands of a concrete podium with the lightweight efficiency of a mass timber superstructure.</p>
-                
-                <p>The mass timber superstructure utilizes Nordic Structures Lam+ Glulam columns and beams, as well as Nordic Structures X-Lam CLT for the floors. The lateral system of the building consists of cast-in-place concrete shearwalls located around the four stair and elevator towers.</p>
+                    <figure class="case-figure">
+                        <div class="case-figure-frame case-figure-frame--light" role="button" tabindex="0" data-lightbox-src="images/seniordesignstructure.png" data-lightbox-group="hp" data-lightbox-light data-lightbox-title="Isometric Structural System" data-lightbox-meta="Figure 1 · Glulam &amp; CLT superstructure over CIP concrete podium">
+                            <img src="images/seniordesignstructure.png" alt="Isometric view of the building's hybrid structural system">
+                        </div>
+                        <figcaption>
+                            <span>Figure 1 — Isometric structural system</span>
+                            <span>Click to inspect</span>
+                        </figcaption>
+                    </figure>
 
-                <div class="project-content-image">
-                    <img src="images/sddetail.png" alt="Concrete Transfer Beam Detail">
-                    <p class="caption">Figure 2: Typical detail of a concrete transfer beam.</p>
-                </div>
+                    <h2>Structural System Optimization</h2>
+                    <p>The final structural strategy balanced the stiffness and ground-floor flexibility of a concrete podium against the lightweight, lower-carbon efficiency of a mass timber superstructure.</p>
+                    <p>The superstructure uses Nordic Structures Lam+ Glulam columns and beams paired with X-Lam CLT floor panels. Lateral loads are resisted by cast-in-place concrete shearwalls arranged around four stair and elevator cores.</p>
 
-                <h3>Load Path & Detailing</h3>
-                <p>A critical challenge in designing the project's structure was connecting the concrete podium to the mass timber superstructure to maximize the efficiency of both systems. Since the podium sits on a 20' x 30' grid layout and the superstructure sits on a 20' x 20' grid layout, we needed to design concrete transfer beams to carry the load of the interior timber columns to the nearest concrete column.</p>
-                
-                <p>To safely span this 10-foot offset and support the heavy point loads, we engineered robust 24-inch by 48-inch concrete T-beams that act integrally with the podium slab. The intense flexural demands required twelve #10 longitudinal bars along the bottom tension face, balanced by four #8 bars at the top. Finally, to resist the extreme shear forces generated by the superstructure above, we detailed #4 stirrups at 3-inch spacing.</p>
+                    <figure class="case-figure">
+                        <div class="case-figure-frame case-figure-frame--light" role="button" tabindex="0" data-lightbox-src="images/sddetail.png" data-lightbox-group="hp" data-lightbox-light data-lightbox-title="Concrete Transfer Beam Detail" data-lightbox-meta="Figure 2 · Section A-A · 24&quot; × 48&quot; T-beam, 12-#10 bot, 4-#8 top, #4 @ 3&quot; o.c.">
+                            <img src="images/sddetail.png" alt="Section detail of the 24 inch by 48 inch concrete transfer T-beam">
+                        </div>
+                        <figcaption>
+                            <span>Figure 2 — Typical concrete transfer beam detail</span>
+                            <span>Click to inspect</span>
+                        </figcaption>
+                    </figure>
 
-                <div class="project-content-image">
-                    <img src="images/sdposter.jpeg" alt="Senior Design Poster Event">
-                    <p class="caption">Figure 3: Senior Design Poster Event with the team and advisors.</p>
-                </div>
+                    <h2>Load Path &amp; Detailing</h2>
+                    <p>Because the podium sits on a 20' × 30' bay layout and the timber superstructure sits on a 20' × 20' grid, interior timber columns landed up to 10 feet off axis from the supporting concrete columns below. Concrete transfer beams carried those concentrated point loads cleanly down into the podium framing.</p>
+                    <p>To handle the flexural and shear demands across that 10-foot offset, we detailed 24" × 48" concrete T-beams acting integrally with the podium slab, reinforced with twelve #10 bottom tension bars, four #8 top bars, and #4 shear stirrups spaced at 3 inches on center.</p>
 
-                <h3>Project Outcome</h3>
-                <p>The culmination of our work on the Hunting Park Residences was showcased at the annual senior design poster presentation, where we defended our hybrid mass timber and concrete structural solution to faculty, peers, and industry professionals. As a result, our team was incredibly honored to be selected as the sole project to represent the Civil, Architectural, and Environmental Engineering (CAEE) department.</p>
-                
-                <p>Advancing to the college-wide Drexel College of Engineering (COE) competition allowed us to pitch our work against the top senior design projects from every engineering discipline. It provided an excellent platform to advocate for sustainable structural design and demonstrate the real-world viability of mass timber in mid-rise urban development. Earning this exclusive spot to compete at the COE level was an immensely rewarding way to conclude the project and validate the countless hours we spent refining our models and calculations.</p>
-                
-            </article>
+                    <figure class="case-figure">
+                        <div class="case-figure-frame" role="button" tabindex="0" data-lightbox-src="images/sdposter.jpeg" data-lightbox-group="hp" data-lightbox-title="Senior Design Poster Presentation" data-lightbox-meta="Figure 3 · Drexel University CAEE &amp; COE Competition">
+                            <img src="images/sdposter.jpeg" alt="Senior Design Poster Event with team and advisors">
+                        </div>
+                        <figcaption>
+                            <span>Figure 3 — Senior Design poster presentation</span>
+                            <span>Click to inspect</span>
+                        </figcaption>
+                    </figure>
 
+                    <h2>Outcome</h2>
+                    <p>Following the department poster presentation, the team was selected as the sole project representing Civil, Architectural, and Environmental Engineering (CAEE) at the college-wide Drexel College of Engineering (COE) competition, presenting our hybrid mass timber solution to faculty and industry reviewers.</p>
+
+                    <div class="case-next">
+                        <a href="academic-archive.html" class="inline-link inline-link--muted">&larr; Undergraduate Archive</a>
+                        <a href="circle-lab.html" class="inline-link">Next: CIRCLE Lab &rarr;</a>
+                    </div>
+                </article>
+            </div>
         </div>
     </main>
 
-    <footer>
-        <p>Contact me: kevinnally01@gmail.com</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="structures.html">Structures</a>
+                <a href="photography.html">Photography</a>
+                <a href="races.html">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+                <a href="contact.html">Connect</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/site.js"></script>
 </body>
 </html>

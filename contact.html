@@ -3,57 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin J Nally | CONNECT</title>
-    <link rel="icon" type="image/png" href="images/favicon.png"> 
+    <title>Kevin J Nally | Connect</title>
+    <meta name="description" content="Contact Kevin J Nally — structural engineer, graduate student, photographer, and endurance athlete based in Philadelphia.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kevin J Nally</h1>
-        <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="structures.html">STRUCTURES</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="updates.html">UPDATES</a>
-            <a href="KevinJNallyResume.pdf" target="_blank">RESUME</a>
-            <a href="contact.html">CONNECT</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link">Structures</a>
+                <a href="photography.html" class="nav-link">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link" aria-current="page">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html">Structures</a>
+            <a href="photography.html">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html" aria-current="page">Connect</a>
         </nav>
     </header>
 
-    <main class="container">
-        
-        <section class="contact-hero">
-            <h2 class="oversized text">CONNECT</h2>
-            <p class="location-text">Based in Philadelphia, PA (EST)<br>Always open for a coffee.</p>
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Connect</span></p>
+                <h1 class="page-title">Connect</h1>
+                <p class="page-lead">
+                    Based in Philadelphia, PA (EST). Always open to talking structural engineering, photography, or endurance sports over coffee.
+                </p>
+            </div>
+        </section>
 
-        <div class="contact-grid">
-            
-            <section class="contact-links">
-                <h3 class="contact-subtitle">Reach Out</h3>
-                <ul class="clean-list">
-                    <li><strong>Email:</strong> <br><a href="mailto:kevinnally01@gmail.com">kevinnally01@gmail.com</a></li>
-                    <li><strong>LinkedIn:</strong> <br><a href="https://www.linkedin.com/in/kevinjnally/">Kevin J Nally</a></li>
-                    <li><strong>Instagram:</strong> <br><a href="https://www.instagram.com/kvnnlly.photo/">kvnnlly.photo</a></li>
-                </ul>
-                <p class="response-time">I typically respond within 24-48 hours.</p>
-            </section>
+        <section class="section">
+            <div class="container">
+                <div class="connect-grid">
+                    <div>
+                        <p class="section-kicker" style="margin-bottom: 16px;">Direct Channels</p>
+                        <ul class="connect-list">
+                            <li class="connect-item">
+                                <div>
+                                    <span class="connect-label">Email</span>
+                                    <a href="mailto:kevinnally01@gmail.com" class="connect-value">kevinnally01@gmail.com</a>
+                                </div>
+                                <button type="button" class="copy-btn" data-copy-text="kevinnally01@gmail.com">Copy</button>
+                            </li>
+                            <li class="connect-item">
+                                <div>
+                                    <span class="connect-label">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/kevinjnally/" target="_blank" rel="noopener" class="connect-value">linkedin.com/in/kevinjnally</a>
+                                </div>
+                                <span class="mono" style="font-size: 0.78rem; color: var(--text-subtle);">&nearr;</span>
+                            </li>
+                            <li class="connect-item">
+                                <div>
+                                    <span class="connect-label">Instagram</span>
+                                    <a href="https://www.instagram.com/kvnnlly.photo/" target="_blank" rel="noopener" class="connect-value">@kvnnlly.photo</a>
+                                </div>
+                                <span class="mono" style="font-size: 0.78rem; color: var(--text-subtle);">&nearr;</span>
+                            </li>
+                            <li class="connect-item">
+                                <div>
+                                    <span class="connect-label">Curriculum Vitae</span>
+                                    <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="connect-value">Resume (PDF)</a>
+                                </div>
+                                <span class="mono" style="font-size: 0.78rem; color: var(--text-subtle);">&nearr;</span>
+                            </li>
+                        </ul>
+                        <p class="mono" style="margin-top: 20px; font-size: 0.76rem; color: var(--text-subtle);">
+                            Typically replies within 24–48 hours.
+                        </p>
+                    </div>
 
-            <section class="micro-blog">
-                <h3 class="contact-subtitle">Currently</h3>
-                <ul class="clean-list">
-                    <li><strong>Training for:</strong><br>Ironman 70.3 Maine</li>
-                    <li><strong>Transitioning to:</strong><br>Masters at Villanova University</li>
-                </ul>
-            </section>
-
-        </div>
-
+                    <div>
+                        <p class="section-kicker" style="margin-bottom: 16px;">Profile</p>
+                        <dl class="facts-panel" style="margin: 0;">
+                            <div class="facts-row">
+                                <dt>Current Role</dt>
+                                <dd>Engineer at Mulhern &amp; Kulp Structural Engineering</dd>
+                            </div>
+                            <div class="facts-row">
+                                <dt>Graduate Study</dt>
+                                <dd>M.S. Student, Villanova University</dd>
+                            </div>
+                            <div class="facts-row">
+                                <dt>Undergraduate</dt>
+                                <dd>B.S. Architectural Engineering, Drexel University (June 2026)</dd>
+                            </div>
+                            <div class="facts-row">
+                                <dt>Location</dt>
+                                <dd>Philadelphia, PA (EST)</dd>
+                            </div>
+                            <div class="facts-row">
+                                <dt>Camera Kit</dt>
+                                <dd>
+                                    Fujifilm X-T30 · Olympus OM-4 —
+                                    <a href="photography.html#camera-setup" style="color: var(--accent);">View specs</a>
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <p>Contact me: kevinnally01@gmail.com</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="structures.html">Structures</a>
+                <a href="photography.html">Photography</a>
+                <a href="races.html">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+                <a href="contact.html">Connect</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/site.js"></script>
 </body>
 </html>

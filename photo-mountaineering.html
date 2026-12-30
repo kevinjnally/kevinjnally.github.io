@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin J Nally | Mountaineering — Photography</title>
+    <meta name="description" content="Mountaineering, alpine ridgelines, backcountry camps, and trail contact sheet.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link">Structures</a>
+                <a href="photography.html" class="nav-link" aria-current="page">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html">Structures</a>
+            <a href="photography.html" aria-current="page">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html">Connect</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span>
+                    <a href="photography.html">Photography</a> <span>/</span>
+                    <span>Mountaineering</span>
+                </p>
+                <h1 class="page-title">Mountaineering</h1>
+                <p class="page-lead">
+                    High country, summit mornings, backcountry camps, and coastal trails from Mt. Whitney and the Tian Shan to Olympic National Park and the Adirondacks.
+                </p>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="subnav-bar">
+                <div class="filter-tabs" role="group" aria-label="Filter by camera body">
+                    <button type="button" class="filter-tab is-active" data-camera-filter="all" aria-pressed="true">All Cameras</button>
+                    <button type="button" class="filter-tab" data-camera-filter="Fujifilm X-T30" aria-pressed="false">Fujifilm X-T30</button>
+                    <button type="button" class="filter-tab" data-camera-filter="Olympus OM-4" aria-pressed="false">Olympus OM-4</button>
+                </div>
+                <span class="filter-count" data-sheet-count>00 frames shown</span>
+            </div>
+
+            <div data-contact-sheet="mountaineering"></div>
+
+            <div class="case-next">
+                <a href="photo-trips.html" class="inline-link inline-link--muted">&larr; Trips</a>
+                <a href="photo-street.html" class="inline-link">Next: Street &rarr;</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="photo-trips.html">Trips</a>
+                <a href="photo-mountaineering.html">Mountaineering</a>
+                <a href="photo-street.html">Street</a>
+                <a href="photo-architecture.html">Architecture</a>
+                <a href="photography.html#camera-setup">Camera Kit</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/photos.js"></script>
+    <script src="js/site.js"></script>
+</body>
+</html>

@@ -3,73 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin J Nally | STRUCTURES</title>
-    <link rel="icon" type="image/png" href="images/favicon.png"> 
+    <title>Kevin J Nally | Structures</title>
+    <meta name="description" content="Structural engineering practice at Mulhern &amp; Kulp, graduate study at Villanova University, and undergraduate project archive.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kevin J Nally</h1>
-        <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="structures.html">STRUCTURES</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="updates.html">UPDATES</a>
-            <a href="KevinJNallyResume.pdf" target="_blank">RESUME</a>
-            <a href="contact.html">CONNECT</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link" aria-current="page">Structures</a>
+                <a href="photography.html" class="nav-link">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html" aria-current="page">Structures</a>
+            <a href="photography.html">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html">Connect</a>
         </nav>
     </header>
 
-    <main class="container">
-        <section id="structures">
-            <h2>STRUCTURAL ENGINEERING & DESIGN</h2>
-            <p style="margin-bottom: 50px;">Selected structural design, analysis, and research projects.</p>
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Structures</span></p>
+                <h1 class="page-title">Structures</h1>
+                <p class="page-lead">
+                    Focus on resilient, low-carbon structural systems across professional practice, graduate coursework, and independent study. Full project documentation will be published here as work becomes shareable.
+                </p>
+            </div>
+        </section>
 
-            <!-- Category 1: Structural Design -->
-            <div class="project-category">
-                <h3>Structural Design</h3>
-                <div class="project-grid">
-                    
-                    <!-- Project Card 1: Senior Design -->
-                    <a href="senior-design.html" class="project-card">
-                        <div class="project-thumb">
-                            <img src="images/seniordesignrender.png" alt="Hunting Park Residences Rendering">
-                        </div>
-                        <div class="project-info">
-                            <h4>Hunting Park Residences</h4>
-                            <p>Senior Design Project: Mass Timber Affordable Housing Development in North Philadelphia</p>
-                        </div>
-                    </a>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Current Practice &amp; Study</p>
+                        <h2 class="section-title">Active Tracks</h2>
+                    </div>
+                    <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="inline-link">Resume PDF &rarr;</a>
+                </div>
 
+                <div class="index-list">
+                    <div class="index-row">
+                        <span class="index-num">01</span>
+                        <div>
+                            <h3 class="index-heading">Mulhern &amp; Kulp Structural Engineering</h3>
+                            <p class="index-role">Engineer · Professional Practice</p>
+                        </div>
+                        <p class="index-body">
+                            Structural engineering practice focused on building design, load-path detailing, and constructible framing systems.
+                        </p>
+                        <span class="index-meta">Present · PA</span>
+                    </div>
+
+                    <div class="index-row">
+                        <span class="index-num">02</span>
+                        <div>
+                            <h3 class="index-heading">Villanova University</h3>
+                            <p class="index-role">Graduate Student · M.S.</p>
+                        </div>
+                        <p class="index-body">
+                            Graduate-level structural engineering study building depth in structural mechanics, design behavior, and resilient infrastructure.
+                        </p>
+                        <span class="index-meta">Present · Villanova, PA</span>
+                    </div>
+
+                    <div class="index-row">
+                        <span class="index-num">03</span>
+                        <div>
+                            <h3 class="index-heading">Personal Studies</h3>
+                            <p class="index-role">Independent Design &amp; Research</p>
+                        </div>
+                        <p class="index-body">
+                            Self-directed exploration across mass timber, embodied carbon reduction, material reuse, and structural clarity in architecture.
+                        </p>
+                        <span class="index-meta">Ongoing</span>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Category 2: Research Projects -->
-            <div class="project-category">
-                <h3>Research Projects</h3>
-                <div class="project-grid">
-                    
-                    <!-- Project Card 3: Research Placeholder -->
-                    <a href="circle-lab.html" class="project-card">
-                        <div class="project-thumb">
-                            <img src="images/circlelab.png" alt="Circle Lab">
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Earlier Documentation</p>
+                        <h2 class="section-title">Undergraduate Archive</h2>
+                        <p class="section-desc">
+                            Kept separate from current professional practice: two completed undergraduate projects from Drexel University (B.S. Architectural Engineering, June 2026) preserved for reference.
+                        </p>
+                    </div>
+                    <a href="academic-archive.html" class="inline-link">Open Archive &rarr;</a>
+                </div>
+
+                <div class="index-list">
+                    <a href="senior-design.html" class="index-row" style="color: inherit;">
+                        <span class="index-num">A1</span>
+                        <div>
+                            <h3 class="index-heading">Hunting Park Residences</h3>
+                            <p class="index-role">Senior Design · Hybrid Mass Timber &amp; Concrete</p>
                         </div>
-                        <div class="project-info">
-                            <h4>CIRCLE: Circular Innovations for Resilient Communities and Livable Environments</h4>
-                            <p>Developing an urban database of building material stocks and flows in Philadelphia to support reuse and recycling efforts</p>
-                        </div>
+                        <p class="index-body">
+                            Nine-story mixed-use affordable housing concept pairing a cast-in-place concrete podium and transfer beams with Glulam and CLT upper floors. CAEE representative to the Drexel COE competition.
+                        </p>
+                        <span class="index-meta">View Case Study &rarr;</span>
                     </a>
 
+                    <a href="circle-lab.html" class="index-row" style="color: inherit;">
+                        <span class="index-num">A2</span>
+                        <div>
+                            <h3 class="index-heading">CIRCLE Lab</h3>
+                            <p class="index-role">Undergraduate Research · Material Stocks &amp; Flows</p>
+                        </div>
+                        <p class="index-body">
+                            Urban database mapping Philadelphia building material stocks and lifecycles to evaluate deconstruction, reuse, and circular material recovery.
+                        </p>
+                        <span class="index-meta">View Summary &rarr;</span>
+                    </a>
                 </div>
             </div>
-
         </section>
     </main>
 
-    <footer>
-        <p>Contact me: kevinnally01@gmail.com</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="structures.html">Structures</a>
+                <a href="academic-archive.html">Undergraduate Archive</a>
+                <a href="photography.html">Photography</a>
+                <a href="races.html">Races</a>
+                <a href="contact.html">Connect</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/site.js"></script>
 </body>
 </html>

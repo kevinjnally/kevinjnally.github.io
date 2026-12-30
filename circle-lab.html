@@ -3,66 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin J Nally | CIRCLE Research</title>
-    <link rel="icon" type="image/png" href="images/favicon.png"> 
+    <title>Kevin J Nally | CIRCLE Lab</title>
+    <meta name="description" content="Undergraduate urban material ecology research mapping Philadelphia building material stocks and flows.">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kevin J Nally</h1>
-        <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="structures.html">STRUCTURES</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="updates.html">UPDATES</a>
-            <a href="KevinNallyResume.pdf" target="_blank">RESUME</a>
-            <a href="contact.html">CONNECT</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Kevin J Nally</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="structures.html" class="nav-link" aria-current="page">Structures</a>
+                <a href="photography.html" class="nav-link">Photography</a>
+                <a href="races.html" class="nav-link">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener" class="nav-link">Resume</a>
+                <a href="contact.html" class="nav-link">Connect</a>
+            </nav>
+            <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+        <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile">
+            <a href="structures.html" aria-current="page">Structures</a>
+            <a href="photography.html">Photography</a>
+            <a href="races.html">Races</a>
+            <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="contact.html">Connect</a>
         </nav>
     </header>
 
-    <div class="project-hero">
-        <img src="images/circlelab.png" alt="CIRCLE Data Visualization">
-        <div class="project-hero-title">
-            <h2>CIRCLE</h2>
-            <p>Circular Innovations for Resilient Communities</p>
-        </div>
-    </div>
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span>
+                    <a href="structures.html">Structures</a> <span>/</span>
+                    <a href="academic-archive.html">Undergraduate Archive</a> <span>/</span>
+                    <span>CIRCLE Lab</span>
+                </p>
+                <h1 class="page-title">CIRCLE Lab</h1>
+                <p class="page-lead">
+                    Circular Innovations for Resilient Communities and Livable Environments — undergraduate research cataloging building material stocks and flows across Philadelphia.
+                </p>
+            </div>
+        </section>
 
-    <main class="container">
-        <div class="case-study-grid">
-            
-            <aside class="project-meta">
-                <div class="meta-item">
-                    <h4>Location</h4>
-                    <p>Philadelphia, PA</p>
-                </div>
-                <div class="meta-item">
-                    <h4>Focus Area</h4>
-                    <p>Urban Material Ecology & Sustainability</p>
-                </div>
-                <div class="meta-item">
-                    <h4>Project Goal</h4>
-                    <p>Database Development & Flow Analysis</p>
-                </div>
-            </aside>
+        <div class="container">
+            <div class="case-hero-media case-hero-media--light" role="button" tabindex="0" data-lightbox-src="images/circlelab.png" data-lightbox-light data-lightbox-title="CIRCLE Building Stock Database" data-lightbox-meta="GIS map, archetype records, and Philadelphia rowhouse references">
+                <img src="images/circlelab.png" alt="CIRCLE urban building material database map and spreadsheet">
+            </div>
 
-            <article class="project-content">
-                <h3>Quantifying the Built Environment</h3>
-                <p>The transition toward sustainable urban infrastructure requires a fundamental shift from linear consumption to circular material economies. The CIRCLE research initiative focuses on developing a comprehensive urban database that maps building material stocks and flows across Philadelphia.</p>
-                
-                <p>By quantifying the embodied materials currently active within the city's building stock, this research provides the essential groundwork required to support large-scale reuse, deconstruction, and recycling efforts, ultimately reducing the structural engineering sector's reliance on virgin material extraction.</p>
+            <div class="case-layout">
+                <aside class="eng-sheet" aria-label="Research specifications">
+                    <p class="eng-sheet-title">Research Sheet · A2</p>
+                    <dl style="margin: 0;">
+                        <div class="eng-row">
+                            <dt>Classification</dt>
+                            <dd>Undergraduate Research (Drexel)</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Location</dt>
+                            <dd>Philadelphia, PA</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Focus Area</dt>
+                            <dd>Urban Material Ecology &amp; Sustainability</dd>
+                        </div>
+                        <div class="eng-row">
+                            <dt>Objective</dt>
+                            <dd>Building stock database &amp; material flow analysis</dd>
+                        </div>
+                    </dl>
+                </aside>
 
-                <h3>Future Applications</h3>
-                <p>The intersection of structural integrity and environmental sustainability is a driving force in modern engineering. By understanding exactly what materials exist in the urban landscape and when they are likely to reach the end of their design lifecycle, structural engineers and urban planners can forecast secondary material availability and design future frameworks adapted for reclaimed resources.</p>
-            </article>
+                <article class="case-prose">
+                    <h2>Quantifying the Built Environment</h2>
+                    <p>Moving sustainable urban infrastructure away from linear consumption requires data on what materials already stand inside a city. The CIRCLE initiative builds a structured urban database mapping building material stocks, construction archetypes, and lifecycles across Philadelphia.</p>
+                    <p>Quantifying the embodied materials currently active within the city's building stock lays the groundwork for large-scale reuse, deconstruction, and recycling — reducing the structural sector's reliance on virgin extraction.</p>
 
+                    <h2>Future Applications</h2>
+                    <p>Understanding what materials exist in the urban landscape — and when buildings approach the end of their service life — allows structural engineers and planners to forecast secondary material availability and design frameworks adapted for reclaimed resources.</p>
+
+                    <div class="case-next">
+                        <a href="academic-archive.html" class="inline-link inline-link--muted">&larr; Undergraduate Archive</a>
+                        <a href="senior-design.html" class="inline-link">Previous: Hunting Park &rarr;</a>
+                    </div>
+                </article>
+            </div>
         </div>
     </main>
 
-    <footer>
-        <p>Contact me: kevinnally01@gmail.com</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Kevin J Nally · Philadelphia, PA</span>
+            <div class="footer-links">
+                <a href="structures.html">Structures</a>
+                <a href="photography.html">Photography</a>
+                <a href="races.html">Races</a>
+                <a href="KevinJNallyResume.pdf" target="_blank" rel="noopener">Resume</a>
+                <a href="contact.html">Connect</a>
+            </div>
+        </div>
     </footer>
 
+    <script src="js/site.js"></script>
 </body>
 </html>
