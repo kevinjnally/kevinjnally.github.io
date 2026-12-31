@@ -40,7 +40,7 @@
                 <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Races</span></p>
                 <h1 class="page-title">Race Sheet</h1>
                 <p class="page-lead">
-                    Quiet record of completed races and single-day mountain efforts. Travel photo essays now live under <a href="photo-trips.html" style="color: var(--accent);">Photography / Trips</a>.
+                    Record of completed races
                 </p>
             </div>
         </section>
@@ -49,7 +49,7 @@
             <div class="container">
                 <div class="section-head">
                     <div>
-                        <p class="section-kicker">Best Verified Marks</p>
+                        <p class="section-kicker">Best Verified Times</p>
                         <h2 class="section-title">Personal Records</h2>
                     </div>
                 </div>
@@ -71,42 +71,35 @@
                                 <td class="mono-cell">16:30</td>
                                 <td class="muted-cell">La Jolla 5K</td>
                                 <td class="mono-cell muted-cell">May 2026</td>
-                                <td class="num-col muted-cell">8th overall</td>
+                                <td class="num-col muted-cell">8th Place - Overall</td>
                             </tr>
                             <tr>
                                 <td>10 Mile</td>
                                 <td class="mono-cell">58:20</td>
                                 <td class="muted-cell">Broad Street Run</td>
                                 <td class="mono-cell muted-cell">May 2026</td>
-                                <td class="num-col muted-cell">3rd consecutive year</td>
+                                <td class="num-col muted-cell">45th Place - M 21-24</td>
                             </tr>
                             <tr>
                                 <td>Half Marathon</td>
                                 <td class="mono-cell">1:18:20</td>
                                 <td class="muted-cell">Jersey City Half Marathon</td>
                                 <td class="mono-cell muted-cell">Apr 2026</td>
-                                <td class="num-col muted-cell">Personal record</td>
+                                <td class="num-col muted-cell">7th Place - M 20-24</td>
                             </tr>
                             <tr>
                                 <td>Marathon</td>
-                                <td class="mono-cell">3:09:27</td>
+                                <td class="mono-cell">2:26:16</td>
                                 <td class="muted-cell">Philadelphia Marathon</td>
-                                <td class="mono-cell muted-cell">Nov 2024</td>
-                                <td class="num-col muted-cell">Debut marathon</td>
+                                <td class="mono-cell muted-cell">Nov 2026</td>
+                                <td class="num-col muted-cell">26th Place - M 20-24</td>
                             </tr>
                             <tr>
                                 <td>Ironman 70.3</td>
                                 <td class="mono-cell">5:22:15</td>
                                 <td class="muted-cell">Musselman 70.3</td>
                                 <td class="mono-cell muted-cell">Jul 2025</td>
-                                <td class="num-col muted-cell">1.2 mi · 56 mi · 13.1 mi</td>
-                            </tr>
-                            <tr>
-                                <td>Single-Day Summit</td>
-                                <td class="mono-cell">14,505 ft</td>
-                                <td class="muted-cell">Mt. Whitney</td>
-                                <td class="mono-cell muted-cell">Jun 2024</td>
-                                <td class="num-col muted-cell">18 hrs · ~7,000 ft gain</td>
+                                <td class="num-col muted-cell">19th Place - M 18-24</td>
                             </tr>
                         </tbody>
                     </table>
@@ -127,9 +120,8 @@
                 <div class="subnav-bar">
                     <div class="filter-tabs" role="group" aria-label="Filter by discipline">
                         <button type="button" class="filter-tab is-active" data-discipline-filter="all" aria-pressed="true">All</button>
-                        <button type="button" class="filter-tab" data-discipline-filter="road" aria-pressed="false">Road</button>
+                        <button type="button" class="filter-tab" data-discipline-filter="running" aria-pressed="false">Running</button>
                         <button type="button" class="filter-tab" data-discipline-filter="triathlon" aria-pressed="false">Triathlon</button>
-                        <button type="button" class="filter-tab" data-discipline-filter="mountain" aria-pressed="false">Mountain</button>
                     </div>
                     <label class="sr-only" for="race-sort">Sort order</label>
                     <select id="race-sort" class="sort-select">
@@ -150,38 +142,38 @@
                             </tr>
                         </thead>
                         <tbody id="race-log-body">
-                            <tr data-date="2026-07" data-discipline="mountain">
-                                <td class="mono-cell muted-cell">Jul 2026</td>
-                                <td>Ak Suu Traverse, Kyrgyzstan</td>
-                                <td class="muted-cell">Mountain</td>
-                                <td class="mono-cell">7-day traverse</td>
+                            <tr data-date="2024-11" data-discipline="running">
+                                <td class="mono-cell muted-cell">Nov 2024</td>
+                                <td>Philadelphia Marathon</td>
+                                <td class="muted-cell">Running</td>
+                                <td class="mono-cell">2:46:16</td>
                                 <td class="num-col">
                                     <button type="button" class="table-photo-btn" data-lightbox-src="images/aksuu.jpg" data-lightbox-group="races" data-lightbox-title="Ak Suu Traverse" data-lightbox-meta="Jul 2026 · Tian Shan Mountains, Kyrgyzstan">View</button>
                                 </td>
                             </tr>
-                            <tr data-date="2026-05-2" data-discipline="road">
+                            <tr data-date="2026-05-2" data-discipline="running">
                                 <td class="mono-cell muted-cell">May 2026</td>
                                 <td>La Jolla 5K</td>
-                                <td class="muted-cell">Road</td>
-                                <td class="mono-cell">16:30 · 8th overall</td>
+                                <td class="muted-cell">Running</td>
+                                <td class="mono-cell">16:30</td>
                                 <td class="num-col">
                                     <button type="button" class="table-photo-btn" data-lightbox-src="images/lajolla5k.jpg" data-lightbox-group="races" data-lightbox-title="La Jolla 5K Finish" data-lightbox-meta="May 2026 · 16:30 · 8th overall">View</button>
                                 </td>
                             </tr>
-                            <tr data-date="2026-05-1" data-discipline="road">
+                            <tr data-date="2026-05-1" data-discipline="Running">
                                 <td class="mono-cell muted-cell">May 2026</td>
                                 <td>Broad Street Run (10 Mile)</td>
-                                <td class="muted-cell">Road</td>
-                                <td class="mono-cell">58:20 · PR</td>
+                                <td class="muted-cell">Running</td>
+                                <td class="mono-cell">58:20</td>
                                 <td class="num-col">
                                     <button type="button" class="table-photo-btn" data-lightbox-src="images/BSRGroupPhoto.jpg" data-lightbox-group="races" data-lightbox-title="Broad Street Run 2026" data-lightbox-meta="May 2026 · 58:20 · Philadelphia, PA">View</button>
                                 </td>
                             </tr>
-                            <tr data-date="2026-04" data-discipline="road">
+                            <tr data-date="2026-04" data-discipline="running">
                                 <td class="mono-cell muted-cell">Apr 2026</td>
                                 <td>Jersey City Half Marathon</td>
-                                <td class="muted-cell">Road</td>
-                                <td class="mono-cell">1:18:20 · PR</td>
+                                <td class="muted-cell">Running</td>
+                                <td class="mono-cell">1:18:20</td>
                                 <td class="num-col">
                                     <button type="button" class="table-photo-btn" data-lightbox-src="images/jchalf26.png" data-lightbox-group="races" data-lightbox-title="Jersey City Half Marathon 2026" data-lightbox-meta="Apr 2026 · 1:18:20">View</button>
                                 </td>
@@ -195,22 +187,22 @@
                                     <button type="button" class="table-photo-btn" data-lightbox-src="images/ironman25.JPG" data-lightbox-group="races" data-lightbox-title="Musselman 70.3 Finish Line" data-lightbox-meta="Jul 2025 · 5:22:15 · 1.2 mi swim / 56 mi bike / 13.1 mi run">View</button>
                                 </td>
                             </tr>
-                            <tr data-date="2024-11" data-discipline="road">
+                            <tr data-date="2024-11" data-discipline="Running">
                                 <td class="mono-cell muted-cell">Nov 2024</td>
                                 <td>Philadelphia Marathon</td>
-                                <td class="muted-cell">Road</td>
+                                <td class="muted-cell">Running</td>
                                 <td class="mono-cell">3:09:27</td>
                                 <td class="num-col">
                                     <button type="button" class="table-photo-btn" data-lightbox-src="images/marathon24.JPG" data-lightbox-group="races" data-lightbox-title="Philadelphia Marathon 2024" data-lightbox-meta="Nov 2024 · 3:09:27 · First marathon">View</button>
                                 </td>
                             </tr>
-                            <tr data-date="2024-06" data-discipline="mountain">
-                                <td class="mono-cell muted-cell">Jun 2024</td>
-                                <td>Mt. Whitney Summit</td>
-                                <td class="muted-cell">Mountain</td>
-                                <td class="mono-cell">14,505 ft · 18 hrs</td>
+                            <tr data-date="2026-05-1" data-discipline="Running">
+                                <td class="mono-cell muted-cell">May 2024</td>
+                                <td>Broad Street Run (10 Mile)</td>
+                                <td class="muted-cell">Running</td>
+                                <td class="mono-cell">1:06:03</td>
                                 <td class="num-col">
-                                    <button type="button" class="table-photo-btn" data-lightbox-src="images/whitney24.jpg" data-lightbox-group="races" data-lightbox-title="Mt. Whitney Summit Sunrise" data-lightbox-meta="Jun 2024 · 14,505 ft · ~7,000 ft gain">View</button>
+                                    <button type="button" class="table-photo-btn" data-lightbox-src="images/BSRGroupPhoto.jpg" data-lightbox-group="races" data-lightbox-title="Broad Street Run 2026" data-lightbox-meta="May 2026 · 58:20 · Philadelphia, PA">View</button>
                                 </td>
                             </tr>
                             <tr id="race-empty-row" hidden>
